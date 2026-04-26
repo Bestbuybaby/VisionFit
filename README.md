@@ -43,10 +43,18 @@ Body-Measurement-Using-CV/
 
 ## 💻 Usage
 
-### Launch the Streamlit App
-```bash
-streamlit run app.py
-```
+### Launch the Web Dashboard
+**React + FastAPI (Production-Ready)**:
+1. Start the Backend API:
+   ```bash
+   python server.py
+   ```
+2. Start the Frontend:
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
 
 ### Using as a Python Library
 ```python
