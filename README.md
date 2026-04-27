@@ -1,8 +1,33 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" />
+  <img src="https://img.shields.io/badge/version-0.5.0--beta-blue.svg?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB.svg?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C.svg?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/MediaPipe-007FFF.svg?style=flat-square&logo=google&logoColor=white" />
+</p>
+
 # VisionFit AI 👕 — CV Body Measurement Pipeline
 
-VisionFit AI is a smart body measurement system that estimates 10 body measurements from a single image using **MediaPipe pose landmarks + MobileNetV2 CNN + MLP regression**, then maps measurements to clothing sizes across 5 brand charts.
+`VisionFit AI` is a professional-grade body measurement system that estimates 10 biometric dimensions from a single image. It leverages a **Hybrid Deep Learning** architecture combining **MediaPipe Pose Landmarks** for skeletal geometry and **MobileNetV2 CNN** for volumetric feature extraction.
+
+## ✨ Demo
+
+`VisionFit` AI is a smart body measurement system that estimates 10 body measurements from a single image using **MediaPipe pose landmarks + MobileNetV2 CNN + MLP regression**, then maps measurements to clothing sizes across 5 brand charts.
+
+<p align="center">
+  <img src="assets/girl.png" width="100%" alt="girl" style="border-radius: 10px;"/>
+</p>
+
+## 🔍 Core Technology: Pose Estimation
+We utilize high-fidelity landmark detection to map 33 key skeletal points, ensuring scale-invariant measurement accuracy.
+
+<p align="center">
+  <img src="assets/image.png" width="49%" alt="Pose Detection 1" style="border-radius: 8px;"/>
+  <img src="assets/boy.png" width="49%" alt="Pose Detection 2" style="border-radius: 8px;"/>
+</p>
 
 ---
+
 
 ## 🚀 Features
 
